@@ -1,8 +1,8 @@
 # One Bowl, Five Minutes: Best High-Protein Bowl
 
-![Protein](https://img.shields.io/badge/protein-57g-brightgreen)
-![Time](https://img.shields.io/badge/time-4%20minutes-blue)
-![One Bowl](https://img.shields.io/badge/one-bowl-orange)
+[![make.fun](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700.svg)](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)
+[![rank](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/lljjyy26/makefun-protein-bowl/rank.svg)](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)
+[![reward](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/lljjyy26/makefun-protein-bowl/reward.svg)](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)
 
 Whisk 200g Greek yogurt (20g protein) and 30g chocolate whey (24g); fold in 100g cottage cheese (11g), 80g frozen cherries, 15g chia. Cold cheesecake bowl: 57g protein, 4 minutes.
 
