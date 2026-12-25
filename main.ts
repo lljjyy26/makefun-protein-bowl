@@ -113,3 +113,17 @@ export default function main(): string {
 if (typeof process !== "undefined" && process.argv[1]?.endsWith("main.ts")) {
   console.log(render());
 }
+
+import { mkdirSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+
+export function writeEntry(): string {
+  validateRecipe();
+  const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+  mkdirSync(outputDir, { recursive: true });
+  const outputPath = join(outputDir, "entry.txt");
+  writeFileSync(outputPath, sentence, "utf8");
+  return outputPath;
+}
+
+writeEntry();
